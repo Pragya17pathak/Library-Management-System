@@ -280,6 +280,7 @@ If you found this project helpful,
 
 This project is developed for educational purposes.
 
+<<<<<<< HEAD
 © 2026 Pragya Pathak. All Rights Reserved.
 
 ## 📜 License
@@ -287,3 +288,6 @@ This project is developed for educational purposes.
 This project is developed for educational purposes.
 
 © 2026 Pragya Pathak. All Rights Reserved.
+=======
+© 2026 Pragya Pathak. All Rights Reserved.
+>>>>>>> 2a4a290 (Update README with professional documentation)

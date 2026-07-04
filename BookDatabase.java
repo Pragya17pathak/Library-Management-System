@@ -2,6 +2,8 @@ import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 
+import javax.swing.JOptionPane;
+
 public class BookDatabase {
 
     // Add Book
@@ -67,6 +69,7 @@ public class BookDatabase {
 
         } catch (Exception e) {
 
+            JOptionPane.showMessageDialog(null, e.toString());
             e.printStackTrace();
             return null;
 
